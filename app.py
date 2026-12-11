@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Smart Student Planner")
+st.title("New Smart Student Planner")
 
 subjects = st.slider(
     "Number of subjects", 1, 10, 5
