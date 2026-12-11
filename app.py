@@ -26,3 +26,4 @@ st.metric(
 )
 
 st.success("Happy Learning!")
+st.balloons()
